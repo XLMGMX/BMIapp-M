@@ -1,0 +1,20 @@
+{
+  "name": "BMI 計算器",
+  "short_name": "BMI 計算",
+  "description": "使用身高與體重計算 BMI、顯示體位分類，並將紀錄儲存在本機。可離線安裝為手機應用程式。",
+  "lang": "zh-Hant",
+  "theme_color": "#3880ff",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": ".",
+  "start_url": ".",
+  "icons": [
+    {
+      "src": "appicon.png",
+      "type": "image/png",
+      "sizes": "500x500",
+      "purpose": "any maskable"
+    }
+  ]
+}
